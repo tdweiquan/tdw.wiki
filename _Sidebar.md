@@ -4,7 +4,7 @@
 https://pt.im/joinchat/sxBJHIHNRzB8V-EVyjt8Sg<br/>
 
 老干妈很下饭（村长群）: <br/>
-https://pt.im/joinchat/t9kCgf8eZy8QV3Xt8Q6FFg <br/>
+https://pt.im%joinchat%t9kCgf8eZy8QV3Xt8Q6FFg <br/>
 
 出借委官方信息发布链接：<br/>
 https://pt.im/chujiewei <br/>
