@@ -50,3 +50,8 @@ PS.
 
 LQSS/MQ
 
+![电子授权书](https://github.com/tdweiquan/tdw/blob/master/WechatIMG30.png)
+![电子授权说明](https://github.com/tdweiquan/tdw/blob/master/WechatIMG31.png)
+
+[团贷网出借人委托授权书](https://github.com/tdweiquan/tdw/blob/master/%E5%9B%A2%E8%B4%B7%E7%BD%91%E5%87%BA%E5%80%9F%E4%BA%BA%E5%A7%94%E6%89%98%E6%8E%88%E6%9D%83%E4%B9%A6v20190416.pdf)
+
