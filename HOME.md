@@ -1,6 +1,13 @@
 # 公告
 ![公告](https://github.com/tdweiquan/tdw/blob/master/gonggao.png)
 
+## 电子授权书附件及说明
+
+[团贷网出借人委托授权书](https://github.com/tdweiquan/tdw/blob/master/%E5%9B%A2%E8%B4%B7%E7%BD%91%E5%87%BA%E5%80%9F%E4%BA%BA%E5%A7%94%E6%89%98%E6%8E%88%E6%9D%83%E4%B9%A6v20190416.pdf)
+
+![电子授权书](https://github.com/tdweiquan/tdw/blob/master/WechatIMG30.png)
+![电子授权说明](https://github.com/tdweiquan/tdw/blob/master/WechatIMG31.png)
+
 # 最新消息 （2019/4/17）
 （今后本站，如无特殊不幸情况，每日简讯将于每日22:00-24：00间更新，请诸位小伙伴周知）
 ![每日进展](https://github.com/tdweiquan/tdw/blob/master/jinzhan.png)
@@ -15,12 +22,16 @@ PS.
 
 LQSS/MQ
 
-## 电子授权书附件及说明
+# 最新消息 （2019/4/16）
+（今后本站，如无特殊不幸情况，每日简讯将于每日22:00-24：00间更新，请诸位小伙伴周知）
 
-[团贷网出借人委托授权书](https://github.com/tdweiquan/tdw/blob/master/%E5%9B%A2%E8%B4%B7%E7%BD%91%E5%87%BA%E5%80%9F%E4%BA%BA%E5%A7%94%E6%89%98%E6%8E%88%E6%9D%83%E4%B9%A6v20190416.pdf)
+2019年4月16日，今日债委会（筹）主要工作：
 
-![电子授权书](https://github.com/tdweiquan/tdw/blob/master/WechatIMG30.png)
-![电子授权说明](https://github.com/tdweiquan/tdw/blob/master/WechatIMG31.png)
+1. 由债委会steven等人，会同部分在京难友，向银监会、保监会和公安部递送了诉求书并附证据材料，对东莞市政府在团贷网事件中前后极度反差、判若两人的政府官方行为提出质疑，并对本次政府和公安在执法中存在的违法违纪问题提出控诉；其中公安部耐心记录了债委会及难友们发起的诉求，并给予积极配合。
+
+2. 整理并发出了电子授权书，具体电子授权书内容和发起电子授权书原因请见下图。需要的难友可以点击`团贷网出借人委托授权书`链接，在新打开页面点击`download`按钮下载电子授权书。
+
+LQSS/MQ
 
 # 开站首语
 
