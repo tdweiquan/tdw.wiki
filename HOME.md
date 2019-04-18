@@ -1,5 +1,8 @@
 # 公告
 ![公告](https://github.com/tdweiquan/tdw/blob/master/gonggao.png)
+![公告](https://github.com/tdweiquan/tdw/blob/master/fangwei.png)
+
+[线上出借人的声音](https://github.com/tdweiquan/tdw/blob/master/%E7%BA%BF%E4%B8%8A%E5%87%BA%E5%80%9F%E4%BA%BA%E7%9A%84%E5%A3%B0%E9%9F%B3%E6%92%A4%E6%8A%A5%E6%A1%88.pdf)
 
 ## 电子授权书附件及说明
 
