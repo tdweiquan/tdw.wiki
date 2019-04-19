@@ -1,7 +1,7 @@
 **相信政府，合法维权，本息全回** <br/>
 
-土豆群链接（新全国总群）：<br/>
-https://pt.im/joinchat/a7DEsFs8ZQTUe_J1AtaPuw<br/>
+土豆群链接（新全国总群）：<br/>https://pt.im/joinchat/qoHeEtkxuUcyz5fe-htAcQ
+<br/>
 
 出借委官方信息发布链接：<br/>
 https://pt.im/chujiewei <br/>
