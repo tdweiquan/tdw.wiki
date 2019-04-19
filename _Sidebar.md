@@ -8,7 +8,7 @@ https://pt.im/chujiewei <br/>
 
 京津冀官方群（原北京群）： <br/>
  https://pt.im/jjjgroup <br/>
-江苏群：<br/>  https://pt.im/joinchat/2gaol-D8jDhPxG0bkzt23w <br/>
+江苏群：<br/>  https://pt.im/joinchat/LeiY98xppIEXRQCZpudqoA <br/>
 山东群：<br/>  https://pt.im/joinchat/Sq14SOzN5jg74b4yvuJoEA <br/>
 浙江群：<br/>  https://pt.im/joinchat/HweHh0sTRN7PWtNcIYgLSQ <br/>
 上海群：<br/>   https://pt.im/joinchat/95asVYsKekg9pBfSZ3afwg <br/>
