@@ -10,7 +10,7 @@ https://pt.im/chujiewei <br/>
  https://pt.im/jjjgroup <br/>
 江苏群：<br/>  https://pt.im/joinchat/LeiY98xppIEXRQCZpudqoA <br/>
 山东群：<br/>  https://pt.im/joinchat/Sq14SOzN5jg74b4yvuJoEA <br/>
-浙江群：<br/>  https://pt.im/joinchat/HweHh0sTRN7PWtNcIYgLSQ <br/>
+浙江群：<br/> https://pt.im/joinchat/IqPRgi2c6aYGAL0sCMmSsQ <br/>
 上海群：<br/>   https://pt.im/joinchat/95asVYsKekg9pBfSZ3afwg <br/>
 河南群：<br/>  https://pt.im/joinchat/hSqhwGO7GtrOSrx4JvEgYQ <br/>
 广东群：<br/>  https://pt.im/joinchat/LL2gQHNpFDwhajqvFt5JOA <br/>
