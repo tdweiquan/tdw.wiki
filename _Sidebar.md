@@ -13,6 +13,7 @@ https://pt.im/chujiewei <br/>
 浙江群：<br/> https://pt.im/joinchat/IqPRgi2c6aYGAL0sCMmSsQ <br/>
 上海群：<br/>   https://pt.im/joinchat/95asVYsKekg9pBfSZ3afwg <br/>
 河南群：<br/>  https://pt.im/joinchat/hSqhwGO7GtrOSrx4JvEgYQ <br/>
+河北群：<br/> https://pt.im/joinchat/koa8Ga5GenOlPSWqxr_veg <br/> 
 广东群：<br/>  https://pt.im/joinchat/LL2gQHNpFDwhajqvFt5JOA <br/>
 湖南群：<br/>  https://pt.im/joinchat/H2vrExinc3U1t-SgPYxOaA <br/>
 湖北群：<br/>  https://pt.im/joinchat/77fshV8jox7wTJBLktZR_Q <br/>
