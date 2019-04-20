@@ -18,5 +18,6 @@ https://pt.im/chujiewei <br/>
 湖北群：<br/>  https://pt.im/joinchat/77fshV8jox7wTJBLktZR_Q <br/>
 陕西群：<br/>  https://pt.im/joinchat/d54PGNi-7L7qN5CYGsbfHQ <br/>
 东北群：<br/>  https://pt.im/dongbeitd <br/>
+甘肃新疆群：<br/> https://pt.im/joinchat/7hmm4FoZsxlMqZjqm2ZLDA <br/>
 云贵川渝（西南群）：<br/>
 https://pt.im/joinchat/YriYa8vwmAd7tk8YCq6rRg
