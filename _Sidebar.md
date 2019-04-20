@@ -6,6 +6,9 @@
 出借委官方信息发布链接：<br/>
 https://pt.im/chujiewei <br/>
 
+安卓翻墙方式：<br/>
+https://github.com/tdweiquan/tdw/blob/master/UPX%20Unblock%20Websites%20Proxy%20Browser%20Private%20Fast_v69.0.3497.100_apkpure.com.apk <br/>
+
 京津冀官方群（原北京群）： <br/>
  https://pt.im/jjjgroup <br/>
 江苏群：<br/>  https://pt.im/joinchat/LeiY98xppIEXRQCZpudqoA <br/>
